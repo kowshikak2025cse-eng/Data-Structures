@@ -97,6 +97,7 @@ case 4:display();break;
 case 5:printf("Exiting the program...");break;
 default:printf("Invalid choice");
 }
-}while(choice!=4);
+}while(choice!=5);
 return 0;
 }
+
